@@ -98,10 +98,6 @@ I'm a passionate Software Developer with expertise in Fullstack. I love building
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Nishly&theme=tokyo-night&hide_border=true)
 
-## 🎵 Now Playing on Spotify
-
-[![Spotify](https://novatorem-kyimai.vercel.app/api/spotify)](https://open.spotify.com/user/Nishly)
-
 ## 💬 Let's Connect!
 
 I'm always open to interesting conversations and collaboration opportunities. Whether you want to discuss the latest tech trends, explore a project idea, or just say hi, feel free to reach out!
